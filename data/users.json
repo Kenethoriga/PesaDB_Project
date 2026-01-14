@@ -1,0 +1,12 @@
+{
+  "schema": {
+    "id": "int",
+    "name": "str"
+  },
+  "rows": [
+    {
+      "id": 1,
+      "name": "Alice"
+    }
+  ]
+}

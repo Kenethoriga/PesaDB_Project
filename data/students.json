@@ -1,0 +1,14 @@
+{
+  "schema": {
+    "id": "int",
+    "name": "str",
+    "grade": "str"
+  },
+  "rows": [
+    {
+      "id": 67,
+      "name": "Origa",
+      "grade": "B"
+    }
+  ]
+}
